@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Yomina Onboarding",
-  description: "Application d'onboarding commercial pour Yomina",
+  description: "Sales onboarding app for Yonima",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,

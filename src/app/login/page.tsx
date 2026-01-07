@@ -74,7 +74,7 @@ export default function LoginPage() {
           {/* Title */}
           <div className="text-center mb-8">
             <h2 className="text-2xl font-bold text-foreground">
-              Connexion Commercial
+              Connexion Sales
             </h2>
             <p className="text-muted-foreground mt-2">
               Connectez-vous pour acceder a votre espace de vente.

@@ -70,7 +70,7 @@ export default function DashboardPage() {
         .single();
 
       // Use full_name from users table, or extract name from email, or default
-      let displayName = "Commercial";
+      let displayName = "Sales";
 
       // Check if full_name is a valid name (not a phone number)
       const isPhoneNumber = (str: string) => /^[\d\s\+\-\(\)]+$/.test(str);
@@ -140,7 +140,7 @@ export default function DashboardPage() {
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
               <Rocket className="h-4 w-4 text-white" />
             </div>
-            <span className="font-bold text-lg">SalesApp</span>
+            <span className="font-bold text-lg">Yonima Sales</span>
           </div>
         </div>
 
@@ -184,7 +184,7 @@ export default function DashboardPage() {
             </div>
             <div className="flex-1 min-w-0">
               <p className="text-sm font-medium truncate">{userName}</p>
-              <p className="text-xs text-muted-foreground">Commercial</p>
+              <p className="text-xs text-muted-foreground">Sales</p>
             </div>
           </div>
           <button
@@ -259,11 +259,6 @@ export default function DashboardPage() {
                   <p className="text-muted-foreground text-sm">Vendeurs Crees</p>
                   <p className="text-3xl font-bold mt-1">
                     {stats.totalVendors}
-                    {stats.totalVendors > 0 && (
-                      <span className="text-sm font-normal text-primary ml-2">
-                        +2 auj.
-                      </span>
-                    )}
                   </p>
                 </div>
                 <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
